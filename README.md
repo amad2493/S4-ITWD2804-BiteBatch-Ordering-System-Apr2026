@@ -1,4 +1,4 @@
-# BiteBatch: Synchronized Web-Based Canteen Ordering System
+# BiteBatch: Synchronized Web-Based Canteen Ordering System (Apr 2026)
 
 Academic Project Paper (**ITWD2804**) for the Diploma in Information Technology at **UNITAR International University** (Jan 2026 - Apr 2026).
 
