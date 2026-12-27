@@ -8,7 +8,35 @@ BiteBatch is a web-based group ordering prototype designed to replace manual ver
 
 - [Project Presentation (PDF)](docs/BiteBatch_Presentation.pdf)
 
-*(This repository stores the architecture, database design, testing documentation, and presentation materials. The full written report is omitted from this public repo for privacy.)*
+*(The full written project paper report is omitted from this public repo for privacy.)*
+
+## Project Structure
+
+```text
+BiteBatch-Ordering-System/
+|-- app.py                          # Flask backend, auth, room sync, SST logic
+|-- templates/
+|   `-- index.html                  # Responsive frontend UI
+|-- BiteBatchDB/
+|   `-- BiteBatchDB.sqlproj         # SQL Server database project file
+|-- docs/
+|   `-- BiteBatch_Presentation.pdf  # Project presentation slides
+|-- requirements.txt                # Python dependencies (Flask, pyodbc)
+`-- README.md
+```
+
+## How to Run Locally
+
+1. Install Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Set up **Microsoft SQL Server Express** locally with a database named `BiteBatchDB` containing the four tables below (`Users`, `Sessions`, `Menu`, `OrderItems`), and confirm the instance name in `app.py` (`get_db_connection()`) matches your SSMS instance (default: `localhost\SQLExpress`).
+3. Start the Flask development server:
+   ```bash
+   python app.py
+   ```
+4. Open the local URL shown in the terminal (default: `http://127.0.0.1:5000`).
 
 ## Problem Statement
 
